@@ -1,0 +1,158 @@
+body{
+  overflow-x: hidden;
+}
+.pic {
+  background-image: url("https://www.pepsico.com/images/default-source/homepage/for_use_pepsico_dotcom_only_20240311_0603.png?sfvrsn=f82dba28_0");
+  background-size: cover;   /* makes image fill the box */
+  background-position: center; /* centers the image */
+  height: 700px;
+  width: 100%;
+}
+.pen{
+  font-size: 66px;
+  font-weight: bold;
+  text-align: center;
+padding-top: 220px;
+  color: white;
+
+}
+/* --------------background-------------------- */
+
+
+
+  /* Shared section styles */
+  .run, .bell, .phone {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    color: white;
+  }
+
+  .run {
+    background-color: green;
+  }
+
+  .bell {
+    background-color: red;
+  }
+
+  .phone {
+    background-color: brown;
+  }
+
+  /* Link style */
+  .fell {
+
+    color: black!important;   /* override Bootstrap */
+    font-weight: bold;
+    transition: all 0.3s ease;
+    padding-bottom: 2px;
+  }
+
+  .fell:hover {
+    color: black !important;   /* ensure hover works */
+    border-bottom: 2px solid black;
+    cursor: pointer;
+  }
+
+  /* --------------------carousel----------------------- */
+  .add {
+    background-image: url("Picture\ →\ Friends\ eating\ Lay\'s\ Lightly\ Salted\ Barbeque\ chips.png");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .so {
+    background-color: white;
+    color: black;
+    font-size: 44px;
+    padding: 4px 8px;
+    display: inline-block;
+    border-radius: 8px;
+  }
+  
+  .we a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .we a:hover {
+    text-decoration: underline;
+    color: #ffcc00;
+    cursor: pointer;
+  }
+
+  /* ----------------2 nd bg ------------------ */
+  
+  .cry {
+    background-image: url("Story\ Thumbnail\ \(3\).png");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .so {
+    background-color: white;
+    color: black;
+    font-size: 44px;
+    padding: 4px 8px;
+    display: inline-block;
+    border-radius: 8px;
+  }
+  
+  .we a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .we a:hover {
+    text-decoration: underline;
+    color: #ffcc00;
+    cursor: pointer;
+  }
+
+  /* ----------------------- 3 rd ----------------------- */
+
+  .pot{
+    font-weight: bold;
+  }
+  .pot li {
+    font-size: 20px;
+    list-style-type: none;
+  }
+  .pot li:hover{
+    text-decoration: underline;
+    color: #ffcc00;
+    cursor: pointer;
+  }
+   
+/* <!-- ----------------------- text and pic-------------------------------- -- */
+
+
+.parallax {
+  /* The image used */
+  background-image: url("Story\ Thumbnail\ \(1\).png");
+
+  /* Set a specific height */
+  min-height: 500px; 
+
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
